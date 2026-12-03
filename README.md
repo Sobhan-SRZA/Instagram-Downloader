@@ -196,7 +196,7 @@ This project is released under **BSD 3-Clause License**. See the `LICENSE` file 
 ## 📞 Contact / Social Links
 
 * 🌐 Website: [srza.ir](https://srza.ir)
-* 📱 Telegram: [d_opa_mine](https://t.me/d_opa_mine) | [Sobhan_SRZA](https://t.me/Sobhan_SRZA)
+* 📱 Telegram: [Sobhan_SRZA](https://t.me/Sobhan_SRZA)
 * 📸 Instagram: [mr.sinre](https://www.instagram.com/mr.sinre)
 * 🎥 YouTube: [@mr_sinre](https://www.youtube.com/@mr_sinre?app=desktop&sub_confirmation=1)
 * 🖥 Twitch: [sobhan_srza](https://www.twitch.tv/sobhan_srza)
